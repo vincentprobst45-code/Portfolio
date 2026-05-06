@@ -1,0 +1,55 @@
+.banner-container{
+    width: 100%;
+    box-shadow: 0px 0px 15px white;
+}
+.banner-img-container{
+    position: relative;
+    width: 100%;
+}
+.crumble-top{
+    position: absolute;
+    top:0;
+    left:0
+}
+.hexagones-pattern{
+    position: absolute;
+    top:0px;
+    left:0;
+  background-image: url("../assets/hexagones_pattern_8_done.png");
+  background-repeat: repeat-x;
+  width: 100%;
+  height: 50px;
+  background-size:contain;
+}
+/* .banner-img{
+    width: 100%;
+    height: 700px;
+    object-fit: fill;
+} */
+.hexagones-pattern-bottom{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-image: url("../assets//hexagones_pattern_8_done.png");
+    background-repeat: repeat-x;
+    width: 100%;
+    background-size: contain;
+    height: 50px;
+  -webkit-transform: rotateX(180deg);
+          transform: rotateX(180deg);
+}
+.banner-text{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width:100%;    
+    height:100%;
+    font-weight: 200;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-size: 60px;
+    color: white;
+}

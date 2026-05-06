@@ -1,0 +1,102 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.developpementweb-container{
+    padding: 3em;
+    border-right: 1px solid white;
+    border-left: 1px solid white;
+    max-width: 80vw;
+    margin-left: auto;
+    margin-right: auto;
+    contain: paint;
+  font-family: "Montserrat", sans-serif;
+
+    .banner-web-img{
+        max-width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+    h1{
+        font-size: 80px;
+        color: white;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+    }
+    h4{
+        margin-top: 2em;
+        margin-bottom: 2em;
+        font-size: 30px;
+        font-weight: 200;
+        text-align: center;
+    }
+    h3{
+        font-size: 45px;
+        font-weight: 200;
+        // padding-left: 1em;
+    }
+    h2{
+        font-size: 60px;
+        font-weight: 200;
+        text-align: center;
+        position: sticky;
+        overflow-y: auto;
+        top: 0;
+        background-color: #000d;
+        padding: 10px;
+        padding-left: 1000px;
+        padding-right: 1000px;
+        margin-left: -1000px;
+        margin-right: -1000px;
+        z-index: 9;
+        background-size: 300% 100vw;
+    }
+    p{
+        color: white;
+        font-size: 20px;
+    }
+    .sticky{
+        position: sticky;
+    }
+    .static{
+        position: static;
+    }
+
+    @media screen and (max-width:991px) {
+        h1{
+            font-size: 60px;
+        }
+        h2{
+            font-size: 40px;
+        }
+        h3{
+            font-size: 30px;
+        }
+        h4{
+            font-size: 20px;
+        }
+        p{
+            font-size: 18px;
+        }
+    }
+    @media screen and (max-width:767px) {
+        h1{
+            font-size: 40px;
+        }
+        h2{
+            font-size: 30px;
+        }
+        h3{
+            font-size: 20px;
+        }
+        h4{
+            font-size: 15px;
+        }
+        p{
+            font-size: 14px;
+        }
+    }
+}

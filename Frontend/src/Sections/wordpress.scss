@@ -1,0 +1,28 @@
+.section-wordpress{
+    border-top:2px solid white;
+    margin-top: 1em;
+    .img-container{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1em;
+        margin-top: 2em;
+    }
+    img{
+        max-width: 80%;
+        border: 5px solid white;
+        transition: 1s;
+    }
+}
+.megagap{
+    transform: translateX(200px);
+}
+.bigTranslateLeft{
+    transform: translateX(-2000px);
+}
+.bigTranslateRight{
+    transform: translateX(2000px);
+}
+.smallTranslateRight{
+    transform: translateX(200px);
+}

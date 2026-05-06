@@ -1,0 +1,139 @@
+.section-react{
+    border-top: 1px solid white;
+    .projet-kasa-container2{
+        display: flex;
+            gap: 0.5em;
+            img{
+                width: 50%;
+                transition: .5s;
+            }
+    }
+    .projet-kasa-container{
+        display: flex;
+        gap:4em;
+        transition: 3s;
+        justify-content: center;    
+
+        .projet-kasa-text-container{
+            // width: 20%;
+            transition: .5s;
+        }
+        .projet-kasa-img-container{
+            transition: .5s;
+            width: 70%;
+        }
+        .projet-kasa-img-container div{
+            display: flex;
+            gap: 0.5em;
+            
+            img{
+                 height: 500px;
+                object-fit: scale-down;
+            }
+        }
+        img{
+            height: 400px;
+            // width: 48%;
+            // padding: 1%;
+            aspect-ratio: auto
+        }
+    }
+    .projet-grimoire-img-container2{
+        display: flex;
+        justify-content: center;
+        transition: 2s;
+        img{
+            height: 500px;
+            transition: .5s;
+        }
+    }
+    .projet-grimoire-container{
+        display: flex;
+        gap:4em;
+        transition: 3s; 
+
+        .projet-grimoire-text-container{
+            transition: 1s;
+        }
+        .projet-grimoire-img-container{
+            transition: 1s;
+            width: 60%;
+        }
+        .projet-grimoire-img-container div{
+            display: flex;
+            flex-direction: column;
+            gap: 0.5em;
+            img{
+                height: auto;
+                object-fit: scale-down;
+            }
+        }
+        img{
+            height: 500px;
+            // width: 48%;
+            // padding: 1%;
+            aspect-ratio: auto
+        }
+    }
+    .megagap{
+        transform: translateX(200px);
+    }
+    .bigTranslateLeft{
+        transform: translateX(-2000px);
+    }
+    .bigTranslateRight{
+        transform: translateX(2000px);
+    }
+    .smallTranslateRight{
+        transform: translateX(200px);
+    }
+
+    @media screen and (max-width:991px)
+    {
+        .projet-kasa-container2{
+            flex-direction: column;
+            img{
+                width: auto;
+            }
+        }
+        .projet-kasa-container{
+            flex-direction: column;
+            .projet-kasa-img-container{
+                width: auto;
+            }
+            .projet-kasa-img-container div{
+            flex-direction: column;
+                img{
+                    height: auto;
+                    object-fit: scale-down;
+                }
+            
+            }
+        }
+        .projet-grimoire-img-container2{
+            img{
+                width: 100%;
+                height: auto;
+            }
+        }
+        .projet-grimoire-container{
+            flex-direction: column;
+            .projet-grimoire-img-container{
+                transition: 1s;
+                width: auto;
+                img{
+                    width: 100%;
+                    height: auto;
+                    object-fit: scale-down;
+                }
+            }
+        }
+        .projet-grimoire-img-container div{
+            justify-content: flex-start;
+        }
+        .projet-grimoire-container{
+            gap: 0;
+        }
+        
+    }
+}

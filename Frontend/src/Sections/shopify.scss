@@ -1,0 +1,40 @@
+.section-shopify{
+    border-top: 1px solid white;
+    margin-top: 1em;
+    .section-shopify-img-container{
+        display: flex;
+        padding: 2em;
+        gap:1em;
+    }.section-shopify-img-container img{
+        width: 48%;
+        transition: .5s ease-in-out;
+    }
+    .shopify-p1{
+        transition: 1s;
+    }
+    .shopify-p2{
+        transition: 1s;
+    }
+    .megagap{
+        transform: translateX(200px);
+    }
+    .bigTranslateLeft{
+        transform: translateX(-2000px);
+    }
+    .bigTranslateRight{
+        transform: translateX(2000px);
+    }
+    .smallTranslateRight{
+        transform: translateX(200px);
+    }
+    @media screen and (max-width:991px)
+    {
+        .section-shopify-img-container{
+            flex-direction: column;
+        }
+        .section-shopify-img-container img{
+            width: auto;
+        }
+
+    }
+}

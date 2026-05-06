@@ -1,0 +1,45 @@
+.section-unrealengine{
+    h1{
+        display: none;
+    }
+    h2{
+        padding-left: 2em;
+        padding-right: 2em;
+        font-size: 60px;
+        font-weight: 200;
+        text-align: center;
+    }
+    h3{
+        padding-left:2em;
+        padding-right: 2em;
+        font-size: 45px;
+        text-decoration:underline;
+        font-weight: 200;
+    }
+    h4{
+        padding-left: 2em;
+        padding-right: 2em;
+        font-size: 30px;
+        text-align: center;
+        font-weight: 200;
+    }
+    p{
+        font-size: 20px;
+        padding-left: 2em;
+        padding-right: 2em;
+    }
+    @media screen and (max-width:991px) {
+        h2{
+            font-size: 40px;
+        }
+        h3{
+            font-size: 30px;
+        }
+        h4{
+            font-size: 20px;
+        }
+        p{
+            font-size: 16px;
+        }
+    }
+}

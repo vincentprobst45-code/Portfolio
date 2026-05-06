@@ -1,0 +1,47 @@
+.section-prestashop{
+    border-top: 1px solid white;
+    margin-top: 1em;
+    .prestashop-img-container{
+        display: flex;
+        align-items: flex-start;
+        gap:1em
+    }
+    .prestashop-img-container img{
+        object-fit:scale-down;
+        max-height: 500px;
+        transition: .7s;
+        
+    }
+    .scrollable-img{
+        object-fit:cover !important;
+        scroll-behavior: auto;
+        width: 750px;
+        position: relative;
+        top:0;
+        aspect-ratio: 768/4040;
+        max-height: none !important;
+        transition: 1.5s;
+    }
+    .scrollable-img-div{
+        overflow-y: scroll;
+        width: 768px;
+        height: 500px;
+        transition: 1.5s;
+    }
+    .img2{
+        transition: 1s !important;
+    }
+    @media screen and (max-width:991px)
+    {
+        .prestashop-img-container{
+            flex-wrap: wrap;
+            justify-content: center;
+            div{
+                max-width: 80%;
+                img{
+                    width: 100%;
+                }
+            }
+        }
+    }
+}

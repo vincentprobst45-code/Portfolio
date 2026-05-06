@@ -1,0 +1,55 @@
+.section-android{
+    .android-banner-container{
+        box-shadow: 0px 0px 15px white,inset 0px 15px 15px -15px white,inset 0px -15px 15px -15px white;
+        padding: 1em;
+        .android-logo-container{
+            margin-left: auto;
+            margin-right: auto;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            width: 400px;
+            height: 200px;
+            box-shadow: 0px 0px 15px white, inset 0px 0px 15px white;
+            border-radius: 20px;
+            padding: 2em;
+            h1{
+                font-weight: 100;
+                font-size: 60px;
+                margin: 0;
+            }
+
+        }
+        img{
+            width: 200px;
+        }
+    }
+    p{
+        padding-left: 2em;
+        padding-right: 2em;
+    }
+
+
+    @media screen and (max-width:600px) {
+        .android-banner-container{
+            .android-logo-container{
+                width: 250px;
+                height: 100px;
+                box-shadow: 0px 0px 15px white, inset 0px 0px 15px white;
+                border-radius: 20px;
+                padding: 2em;
+                h1{
+                    font-weight: 100;
+                    font-size: 40px;
+                    margin: 0;
+                }
+
+            }
+            img{
+                width: 125px;
+            }
+
+        }
+    }
+}

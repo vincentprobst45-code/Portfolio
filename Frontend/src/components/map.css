@@ -1,0 +1,15 @@
+.map-wrap {
+  position: relative;
+  width: 90%;
+  height: 700px;
+  /* height: calc(100vh - 77px);*/
+  display: flex;
+  justify-content: center;
+  margin: 0 1em;
+}
+
+.map {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}

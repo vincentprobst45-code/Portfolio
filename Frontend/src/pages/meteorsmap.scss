@@ -1,0 +1,224 @@
+
+.meteors-map-intro-text-container{
+    padding: 2em;
+}
+.banner-div-meteors{
+    width: 100%;
+}
+.section-meteorsmap{
+ display: flex;
+justify-content: center;
+// margin-top:0;
+gap:2em;
+    .map-container{
+    position: relative;
+    canvas{
+        position: absolute;
+        top:0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width:600px;
+        height: 450px;
+        pointer-events: none;
+    }
+}
+.meteors-map-container{
+    width: 100%;
+}
+.meteors-map-options-container{
+    padding: 1em;
+    border: 1px solid white;
+    border-radius: 20px;
+    margin: 0 2em;
+    min-width: 300px;
+    div{
+        padding: 1em;
+    }
+}
+
+.map-labels{
+    margin: 2em;
+}
+
+.circle{
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    margin-left: 1em;
+    margin-right: .5em;
+    border-radius: 50%;
+    box-shadow: inset 1px 1px 5px #000;
+}
+
+.xs-circle{
+    background-color: #00FF00;
+}
+.s-circle{
+    background-color: #FFFF00;
+}
+.m-circle{
+    background-color: #FFA500;
+}
+.l-circle{
+    background-color: #FF0000;
+}
+.xl-circle{
+    background-color: #9900ff;
+}
+
+.xs-year{
+    background-color: #aaa;
+}
+.s-year{
+    background-color: #0000FF;
+}
+.m-year{
+    background-color: #00FFFF;
+}
+.l-year{
+    background-color: #FF00FF;
+}
+.xl-year{
+    background-color: #FF0000;
+}
+
+.switch .offspan{
+    pointer-events: none;
+    content: "lol";
+    color: #ccc;
+    /* background-color: blue; */
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left:40px;
+    bottom: 0;
+    z-index: 2;
+    padding-left: 5px;
+}
+.switch .onspan{
+    position: absolute;
+    top:0;
+    right: 54px;
+    z-index:2;
+    background-color: #2196F3;
+    transition: .1s;
+    padding-left: 12px;
+    color: white;
+}
+.switch span{
+    pointer-events: none;
+    content: "lol";
+    color: #ccc;
+    /* background-color: blue; */
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    bottom: 0;
+
+}
+/* The switch - the box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 80px;
+  height: 34px;
+  margin-left: 10px;
+  z-index: 3;
+  background-color: #151c27;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider-toggle {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* background-color: #151c2700; */
+  -webkit-transition: .4s;
+  transition: .4s;
+  z-index: 3;
+  box-shadow: inset 0px 0px 10px red;
+}
+
+.slider-toggle:before {
+  position: absolute;
+  content: "";
+  height: 42px;
+  width: 42px;
+  left: -4px;
+  bottom: -4px;
+  background-color: #324257;
+  -webkit-transition: .1s;
+  transition: .1s;
+  z-index: 3;
+  box-shadow: inset 0px 0px 5px black;
+}
+input:checked > .switch{
+    background-color: red;
+}
+input:checked + .slider-toggle {
+  box-shadow: inset 0px 0px 10px blue;
+}
+input:checked + .knobs {
+    color: red;
+}
+input:focus + .knobs {
+    color: red;
+}
+
+input:focus + .slider-toggle {
+  /* box-shadow: 0 0 1px #2196F3; */
+}
+
+input:checked ~ .onspan{
+    right: 24px;
+}
+
+input:checked + .slider-toggle:before {
+  -webkit-transform: translateX(46px);
+  -ms-transform: translateX(46px);
+  transform: translateX(46px);
+  /* background-color: #2196F3; */
+  height: 42px;
+  width: 42px;
+  left: 0px;
+  bottom: -4px;
+  z-index: 3;
+  box-shadow: inset 0px 0px 5px black;
+}
+
+}
+@media screen and (max-width: 767px){
+    
+    .section-meteorsmap{
+     display: block;
+    }
+}
+.scrolldiv{
+  position: fixed;
+  width: 100px;
+  height: 50px;
+  background-color: #000c;
+  left:70%;
+  right: 90%;
+  bottom: 20%;
+  top:70%;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.scrolldiv p{
+  margin: 0;
+}
